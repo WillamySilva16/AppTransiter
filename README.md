@@ -16,9 +16,9 @@ Nossa equipe foi contratada para projetar o **APP TRANSITER**, aplicando a metod
 
 ## 👥 Equipe (Scrum Roles)
 
-- **Product Owner:** Nome do integrante  
-- **Scrum Master:** Nome do integrante  
-- **Development Team:** Demais integrantes
+- **Product Owner:** Willamy Ruan dos Santos Silva  
+- **Scrum Master:** (definir se houver mais integrante)  
+- **Development Team:** (definir se houver mais integrantes)
 
 ---
 
@@ -54,4 +54,23 @@ Nossa equipe foi contratada para projetar o **APP TRANSITER**, aplicando a metod
 
 ## 🗂️ Gestão do Projeto
 
-Utilizamos o **GitHub Projects** para organizar as tarefas com Scrum/Kanban.
+Utilizamos o **GitHub Projects** para organizar as tarefas com Scrum/Kanban.  
+
+🔹 Colunas principais:  
+- **Product Backlog**  
+- **To Do**  
+- **In Progress**  
+- **Done**  
+
+🔹 Cada tarefa foi registrada como **Issue**, associada a um **Milestone (Sprint)**.
+
+---
+
+## ⚙️ Tecnologias (planejadas)
+- **Frontend:** React Native (aplicativo mobile multiplataforma)  
+- **Backend:** Node.js com Express  
+- **Banco de Dados:** PostgreSQL  
+- **API de Mapas:** Google Maps API  
+- **Hospedagem:** Heroku (backend) e Firebase (push notifications)  
+
+---
