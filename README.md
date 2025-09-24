@@ -1,75 +1,57 @@
-# Projeto SeleSantos ⚽
+# 🚦 APP TRANSITER
 
-Mini game para montar a seleção de todos os tempos do Santos, escolhido pela torcida.  
-Este projeto faz parte da campanha **Santos do Mundo** 🌍.
 
----
-
-## 🎯 Objetivos
-- Gerar cadastros de Leads para a campanha.
-- Engajar a torcida com a internacionalização da marca.
-- Permitir compartilhar a SeleSantos nas redes sociais.
+A **Gibimba Foods** está em expansão e precisa de um software para auxiliar na **roteirização de entregas**, levando em consideração acidentes, congestionamentos e imprevistos no trânsito.  
+Nossa equipe foi contratada para projetar o **APP TRANSITER**, aplicando a metodologia **Scrum** para organizar o desenvolvimento.
 
 ---
 
-## ✅ Tarefas
-- [ ] Criar tela de cadastro de usuários  
-- [ ] Implementar validação de formulários  
-- [ ] Criar tela de escolha do esquema tático  
-- [ ] Implementar lógica de mudança de esquema tático  
-- [ ] Criar etapa de posição do Pelé e de outros jogadores
-- [ ] Desenvolver seleção de jogadores  
-- [ ] Implementar salvar escalação no banco  
-- [ ] Gerar imagem final do time escalado  
-- [ ] Implementar compartilhamento em redes sociais  
-- [ ] Desenvolver área de relatórios e exportação  
+## 🎯 Objetivos do Projeto
+- Roteirizar entregas de forma inteligente.
+- Ajustar rotas em tempo real (acidentes, congestionamentos etc).
+- Garantir entregas mais rápidas e eficientes.
+- Fornecer um painel de acompanhamento para gestores.
 
 ---
 
-## ⚙️ Requisitos Funcionais
-1. Cadastro de leads com validação de dados.  
-2. Escolha entre diferentes esquemas táticos.  
-3. Definição da posição do Pelé.  
-4. Validação da quantidade de jogadores.  
-5. Navegação entre etapas com possibilidade de voltar.  
-6. Salvamento dos dados no banco (cadastro + escalação).  
-7. Geração de imagem final da SeleSantos.  
-8. Compartilhamento em redes sociais.  
-9. Relatório de estatísticas de escolhas.  
-10. Exportação de leads para CSV/Excel.  
+## 👥 Equipe (Scrum Roles)
+
+- **Product Owner:** Nome do integrante  
+- **Scrum Master:** Nome do integrante  
+- **Development Team:** Demais integrantes
 
 ---
 
-## 🛡️ Requisitos Não Funcionais
-1. Mobile-first.  
-2. Alta disponibilidade.  
-3. Interface intuitiva e responsiva.  
-4. Conformidade com LGPD.  
-5. Validações de entrada seguras.  
-6. Banco escalável.  
-7. Compartilhamento rápido com redes sociais.  
-8. Exportação compatível com Excel/CSV.  
-9. Tempo de carregamento < 3 segundos.  
-10. Recuperação de senha segura.  
+## 📌 Backlog do Produto (Histórias de Usuário)
+
+- [ ] Eu, como **entregador**, quero me **cadastrar/login** no app para poder acessar minhas entregas.  
+- [ ] Eu, como **entregador**, quero **receber rotas otimizadas** para realizar entregas com menos atrasos.  
+- [ ] Eu, como **entregador**, quero **visualizar rotas alternativas** em caso de acidentes ou congestionamentos.  
+- [ ] Eu, como **gestor**, quero **acompanhar as entregas em tempo real**.  
+- [ ] Eu, como **gestor**, quero **consultar histórico de entregas** para gerar relatórios.  
 
 ---
 
-## ⏱️ Estimativa de Esforço
-| Tarefa | Esforço Estimado |
-|--------|------------------|
-| Cadastro de usuários | 2 dias |
-| Validação de formulários | 1 dia |
-| Tela de esquema tático | 2 dias |
-| Lógica de mudança de esquema | 2 dias |
-| Posição do Pelé | 1 dia |
-| Seleção de jogadores | 3 dias |
-| Escalar e salvar no banco | 2 dias |
-| Gerar imagem do time | 3 dias |
-| Compartilhamento redes sociais | 2 dias |
-| Relatórios e exportação | 4 dias |
-**Total:** ~22 dias úteis  
+## 🏃‍♂️ Organização em Sprints
+
+**Sprint 1**  
+- Cadastro e login de entregadores.  
+- Integração inicial com mapa.  
+
+**Sprint 2**  
+- Roteirização automática.  
+- Sugestão de rotas alternativas.  
+
+**Sprint 3**  
+- Notificações em tempo real.  
+- Histórico de entregas.  
+
+**Sprint 4**  
+- Painel do gestor.  
+- Ajustes finais e testes.  
 
 ---
 
-## 📌 Kanban no GitHub Projects
-As tarefas estão organizadas em **To Do / In Progress / Done** no GitHub Projects.  
+## 🗂️ Gestão do Projeto
+
+Utilizamos o **GitHub Projects** para organizar as tarefas com Scrum/Kanban.
